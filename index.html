@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#FFFFFF;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<title>Get a $750 Walmart Gift Card | Rewards Club</title>
+<meta name="description" content="Complete the required partner offers. Eligible participants receive their gift card by email.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #FFFFFF;
+    --panel: #F3F7FD;
+    --panel-line: #DCE6F5;
+    --blue: #0071CE;
+    --blue-dark: #0A4FA8;
+    --blue-light: #1E8BF0;
+    --text: #0B1B33;
+    --muted: #5B6B82;
+    --soft: #3F4F66;
+    --gold: #F5A800;
+    --green: #2E9B57;
+  }
+  html { background: var(--bg) !important; color-scheme: light only; -webkit-text-size-adjust: 100%; }
+  body {
+    background:
+      radial-gradient(ellipse 90% 30% at 50% 0%, rgba(0,113,206,0.10), transparent 70%),
+      var(--bg) !important;
+    color: var(--text) !important;
+    font-family: 'Nunito Sans', sans-serif;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { width: 100%; max-width: 430px; margin: 0 auto; }
+  h1, h2, h3 { font-family: 'Inter Tight', sans-serif; }
+
+  /* HEADER */
+  .bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: calc(14px + env(safe-area-inset-top)) 18px 14px;
+    border-bottom: 1px solid #E6EDF7;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+  .wm {
+    display: inline-flex; align-items: center; gap: 4px;
+    background: var(--blue) !important; color: #fff !important;
+    font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 15px; letter-spacing: -0.2px;
+    padding: 6px 9px; border-radius: 6px; line-height: 1;
+  }
+  .wm svg { width: 14px; height: 14px; }
+  .rc { font-size: 11px; font-weight: 800; letter-spacing: 0.3em; color: #7A8AA3 !important; white-space: nowrap; }
+  .live {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1px solid var(--panel-line); background: var(--panel) !important; border-radius: 999px;
+    padding: 6px 13px; font-size: 12px; font-weight: 800; letter-spacing: 0.2em; color: var(--soft) !important;
+  }
+  .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--green) !important; display: block; }
+
+  .page { padding: 22px 18px calc(36px + env(safe-area-inset-bottom)); }
+
+  /* GIFT CARD */
+  .gc {
+    position: relative; overflow: hidden; width: 100%; aspect-ratio: 1.6 / 1;
+    border-radius: 26px; padding: 26px 24px 22px;
+    background: linear-gradient(135deg, #2A94F4 0%, #0A7AE0 28%, #0A5CC0 62%, #073F8A 100%) !important;
+    box-shadow: 0 24px 48px rgba(0,113,206,0.30), inset 0 1px 0 rgba(255,255,255,0.25);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .gc::before {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(112deg, transparent 18%, rgba(255,255,255,0.24) 36%, rgba(255,255,255,0.06) 50%, transparent 60%);
+    pointer-events: none;
+  }
+  .ring, .disc { position: absolute; border-radius: 50%; pointer-events: none; }
+  .ring { width: 270px; height: 270px; top: -110px; right: -86px; border: 1px solid rgba(255,255,255,0.20); }
+  .disc { width: 210px; height: 210px; top: -100px; right: -60px; background: rgba(5,35,100,0.25) !important; }
+  .gc-t { position: relative; font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 13px; letter-spacing: 0.26em; color: #fff !important; }
+  .gc-s { position: relative; margin-top: 8px; font-size: 13px; color: rgba(255,255,255,0.75) !important; }
+  .gc-amt { position: relative; font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: clamp(52px, 17vw, 70px); line-height: 0.95; letter-spacing: -0.03em; color: #fff !important; }
+  .gc-bal { position: relative; margin-top: 8px; font-size: 14px; color: rgba(255,255,255,0.8) !important; }
+
+  /* HERO TEXT */
+  h1 { margin-top: 24px; font-weight: 900; font-size: clamp(28px, 8.6vw, 34px); line-height: 1.06; letter-spacing: -0.03em; color: var(--text) !important; }
+  h1 span { color: var(--blue) !important; }
+  .sub { margin-top: 14px; font-size: 16px; line-height: 1.5; color: var(--muted) !important; }
+
+  /* CTA */
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    width: 100%; padding: 18px 14px; border-radius: 999px; text-decoration: none;
+    background: linear-gradient(100deg, var(--blue-light) 0%, var(--blue) 55%, var(--blue-dark) 100%) !important;
+    color: #fff !important; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase;
+    box-shadow: 0 14px 30px rgba(0,113,206,0.35);
+    -webkit-tap-highlight-color: transparent; transition: transform .1s ease, opacity .15s ease;
+  }
+  .cta:active { transform: scale(0.985); opacity: .94; }
+  .cta.first { margin-top: 26px; }
+  .ssl { margin-top: 18px; text-align: center; font-size: 14px; letter-spacing: 0.08em; color: var(--muted) !important; }
+  .ssl b { color: var(--green) !important; margin-right: 6px; font-weight: 800; }
+
+  /* STEPS */
+  .eyebrow { margin-top: 58px; font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 12px; letter-spacing: 0.3em; color: var(--blue) !important; }
+  h2 { margin-top: 10px; font-weight: 900; font-size: clamp(28px, 8.4vw, 34px); letter-spacing: -0.03em; color: var(--text) !important; }
+  .tl { list-style: none; margin-top: 24px; }
+  .tl li { position: relative; padding-left: 64px; margin-bottom: 14px; }
+  .tl li::before {
+    content: ''; position: absolute; left: 21px; top: 44px; bottom: -14px; width: 2px;
+    background: linear-gradient(180deg, rgba(0,113,206,0.65), rgba(0,113,206,0.12));
+  }
+  .tl li:last-child::before { background: linear-gradient(180deg, rgba(0,113,206,0.3), transparent); }
+  .dot {
+    position: absolute; left: 0; top: 0; width: 44px; height: 44px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 28%, #4DA3F5, #0071CE 70%) !important;
+    color: #fff !important; font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 19px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 16px rgba(0,113,206,0.35);
+  }
+  .st-card { background: var(--panel) !important; border: 1px solid var(--panel-line); border-radius: 20px; padding: 18px 18px 17px; }
+  .st-card h3 { font-weight: 800; font-size: 18px; letter-spacing: -0.01em; color: var(--text) !important; }
+  .st-card p { margin-top: 7px; font-size: 15px; line-height: 1.5; color: var(--muted) !important; }
+
+  /* REVIEWS */
+  .rv-title { margin-top: 52px; font-weight: 900; font-size: clamp(24px, 7.2vw, 28px); letter-spacing: -0.03em; color: var(--text) !important; }
+  .rv-scroll {
+    display: flex; gap: 14px; overflow-x: auto; margin: 18px -18px 0; padding: 0 18px 14px;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .rv-scroll::-webkit-scrollbar { display: none; }
+  .rv {
+    flex: 0 0 80%; max-width: 300px; scroll-snap-align: start;
+    background: #FFFFFF !important; border: 1px solid var(--panel-line); border-radius: 26px; padding: 20px 19px 22px;
+    box-shadow: 0 8px 22px rgba(10,60,130,0.07);
+  }
+  .rv-head { display: flex; align-items: center; gap: 13px; }
+  .av { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, #1E8BF0, #0A5CC0) !important; color: #fff !important; font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 19px; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+  .nm { font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 17px; color: var(--text) !important; line-height: 1.15; }
+  .loc { margin-top: 2px; font-size: 14px; color: var(--muted) !important; }
+  .stars { margin: 14px 0 10px; font-size: 17px; letter-spacing: 3px; color: var(--gold) !important; }
+  .stars .off { color: #D3DAE6 !important; }
+  .rv p { font-size: 15px; line-height: 1.55; color: var(--soft) !important; }
+
+  .cta.second { margin-top: 30px; }
+
+  /* FOOTER */
+  .foot { margin-top: 34px; border-top: 1px solid #E6EDF7; background: #F8FAFD !important; padding: 28px 18px calc(30px + env(safe-area-inset-bottom)); }
+  .foot-brand { display: flex; align-items: center; gap: 14px; }
+  .foot-brand .rcb { font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: 0.01em; color: var(--text) !important; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 22px; }
+  .links a { font-size: 15px; color: var(--soft) !important; text-decoration: none; }
+  .fine { margin-top: 22px; font-size: 13px; line-height: 1.6; color: #8794A8 !important; }
+  .fine + .fine { margin-top: 14px; }
+
+  @media (prefers-color-scheme: dark) {
+    html, body { background: var(--bg) !important; color: var(--text) !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar wrap">
+  <div class="brand">
+    <span class="wm">Walmart
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="#FFC220">
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4"/>
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(60 12 12)"/>
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(120 12 12)"/>
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(180 12 12)"/>
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(240 12 12)"/>
+        <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(300 12 12)"/>
+      </svg>
+    </span>
+    <span class="rc">REWARDS CLUB</span>
+  </div>
+  <div class="live"><i></i>LIVE</div>
+</header>
+
+<div class="wrap">
+  <main class="page">
+
+    <section class="gc" aria-label="Walmart gift card">
+      <div class="ring"></div><div class="disc"></div>
+      <div>
+        <div class="gc-t">GIFT CARD</div>
+        <div class="gc-s">walmart.com</div>
+      </div>
+      <div>
+        <div class="gc-amt">$750</div>
+        <div class="gc-bal">walmart.com balance</div>
+      </div>
+    </section>
+
+    <h1>Get a <span>$750 Walmart</span> gift card</h1>
+    <p class="sub">Complete the required partner offers. Eligible participants receive their card by email.</p>
+
+    <a class="cta first" href="https://linkthem.net/?offer_id=1157&aff_id=186061" target="_blank" rel="noopener">Claim my $750 Walmart card <span aria-hidden="true">→</span></a>
+    <div class="ssl"><b>✓</b>SSL secure</div>
+
+    <div class="eyebrow">STEP BY STEP</div>
+    <h2>How it works</h2>
+
+    <ol class="tl">
+      <li>
+        <div class="dot">1</div>
+        <div class="st-card"><h3>Tap claim now</h3><p>Begin your reward.</p></div>
+      </li>
+      <li>
+        <div class="dot">2</div>
+        <div class="st-card"><h3>Complete partner offers</h3><p>Finish 4–5 offers from our partners. Each shows its terms first.</p></div>
+      </li>
+      <li>
+        <div class="dot">3</div>
+        <div class="st-card"><h3>Get your gift card</h3><p>Delivered to your inbox once confirmed.</p></div>
+      </li>
+    </ol>
+
+    <h2 class="rv-title">What people are saying</h2>
+    <div class="rv-scroll">
+      <article class="rv">
+        <div class="rv-head"><div class="av">D</div><div><div class="nm">Denise</div><div class="loc">Texas</div></div></div>
+        <div class="stars">★★★★★</div>
+        <p>Was skeptical at first, but the steps were clear the whole way. Picked the offers that made sense for me and the confirmation hit my email a few days later. Used it on groceries on top of Walmart's rollback discounts.</p>
+      </article>
+      <article class="rv">
+        <div class="rv-head"><div class="av">K</div><div><div class="nm">Keisha</div><div class="loc">Georgia</div></div></div>
+        <div class="stars">★★★★★</div>
+        <p>Nice that it shows what each offer involves before you commit. No surprises. I used the card on school supplies and household items.</p>
+      </article>
+      <article class="rv">
+        <div class="rv-head"><div class="av">M</div><div><div class="nm">Marcus</div><div class="loc">Ohio</div></div></div>
+        <div class="stars">★★★★★</div>
+        <p>Support answered when I had a question about one of the partner offers. That alone made me trust it more than the other stuff I've tried.</p>
+      </article>
+      <article class="rv">
+        <div class="rv-head"><div class="av">A</div><div><div class="nm">Angela</div><div class="loc">California</div></div></div>
+        <div class="stars">★★★★<span class="off">★</span></div>
+        <p>Process was smoother than I expected. Did most of it on my phone and just read the terms on each offer like it says. The card covered a big grocery run.</p>
+      </article>
+      <article class="rv">
+        <div class="rv-head"><div class="av">B</div><div><div class="nm">Brandon</div><div class="loc">Florida</div></div></div>
+        <div class="stars">★★★★★</div>
+        <p>Took my time, picked the deals that made sense for me, and everything came through to my inbox like they said. Straightforward.</p>
+      </article>
+      <article class="rv">
+        <div class="rv-head"><div class="av">N</div><div><div class="nm">Nicole</div><div class="loc">Arizona</div></div></div>
+        <div class="stars">★★★★★</div>
+        <p>Liked that there was no pressure to rush. Worked through it at my own pace with clear instructions at every step. Between the deals and Walmart's in-store discounts I saved a lot.</p>
+      </article>
+    </div>
+
+    <a class="cta second" href="https://linkthem.net/?offer_id=1157&aff_id=186061" target="_blank" rel="noopener">Claim my $750 gift card <span aria-hidden="true">→</span></a>
+
+  </main>
+
+  <footer class="foot">
+    <div class="foot-brand">
+      <span class="wm">Walmart
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="#FFC220">
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4"/>
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(60 12 12)"/>
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(120 12 12)"/>
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(180 12 12)"/>
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(240 12 12)"/>
+          <rect x="10.6" y="1" width="2.8" height="8" rx="1.4" transform="rotate(300 12 12)"/>
+        </svg>
+      </span>
+      <span class="rcb">REWARDS CLUB</span>
+    </div>
+    <nav class="links">
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Contact</a>
+    </nav>
+    <p class="fine">Independent promotion. Not affiliated with or endorsed by Walmart Inc. Open to US residents 18+.</p>
+    <p class="fine">© 2026 Rewards Club. All rights reserved.</p>
+  </footer>
+</div>
+
+</body>
+</html>
